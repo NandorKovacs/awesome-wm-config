@@ -11,7 +11,7 @@ audio_output.setup { invert_scroll = true }
 
 -- Only what differs on this machine; the rest is common/core/defaults.lua.
 require("common.core") {
-  terminal = "kgx",
+  terminal = "alacritty",
   lock_cmd = "systemctl suspend",
   keyboard_layouts = { "us2" },
 
